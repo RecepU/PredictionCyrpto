@@ -1,82 +1,82 @@
 [
     {
-        "symbol": "ena",
-        "price": 0.116664,
-        "percent_change_24h": 11.30712,
-        "volume_24h": 411255302.0,
+        "symbol": "pepe",
+        "price": 4.17e-06,
+        "percent_change_24h": 10.98626,
+        "volume_24h": 310118765.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 11.30712%"
+        "reason": "Social activity: N/A, Price Change: 10.98626%"
     },
     {
-        "symbol": "hbar",
-        "price": 0.04695329,
-        "percent_change_24h": 5.93893,
-        "volume_24h": 57943735.0,
+        "symbol": "uni",
+        "price": 4.41,
+        "percent_change_24h": 10.86249,
+        "volume_24h": 267845861.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 5.93893%"
+        "reason": "Social activity: N/A, Price Change: 10.86249%"
     },
     {
-        "symbol": "ada",
-        "price": 0.12779,
-        "percent_change_24h": 5.52928,
-        "volume_24h": 296581780.0,
+        "symbol": "eth",
+        "price": 1557.62,
+        "percent_change_24h": 9.62171,
+        "volume_24h": 12164787383.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 5.52928%"
+        "reason": "Social activity: N/A, Price Change: 9.62171%"
     },
     {
-        "symbol": "link",
-        "price": 7.49,
-        "percent_change_24h": 5.37169,
-        "volume_24h": 206923773.0,
+        "symbol": "near",
+        "price": 2.43,
+        "percent_change_24h": 8.73205,
+        "volume_24h": 277540840.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 5.37169%"
+        "reason": "Social activity: N/A, Price Change: 8.73205%"
+    },
+    {
+        "symbol": "doge",
+        "price": 0.0495726,
+        "percent_change_24h": 8.55033,
+        "volume_24h": 442514596.0,
+        "galaxy_score": 0.0,
+        "reason": "Social activity: N/A, Price Change: 8.55033%"
     },
     {
         "symbol": "sui",
-        "price": 0.560827,
-        "percent_change_24h": 5.05465,
-        "volume_24h": 222466318.0,
+        "price": 0.606038,
+        "percent_change_24h": 8.01634,
+        "volume_24h": 212572559.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 5.05465%"
+        "reason": "Social activity: N/A, Price Change: 8.01634%"
     },
     {
-        "symbol": "cro",
-        "price": 0.03505981,
-        "percent_change_24h": 3.76332,
-        "volume_24h": 7567369.0,
+        "symbol": "qnt",
+        "price": 124.07,
+        "percent_change_24h": 7.36235,
+        "volume_24h": 35919000.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 3.76332%"
+        "reason": "Social activity: N/A, Price Change: 7.36235%"
     },
     {
-        "symbol": "xlm",
-        "price": 0.118097,
-        "percent_change_24h": 3.59269,
-        "volume_24h": 124595222.0,
+        "symbol": "sol",
+        "price": 59.37,
+        "percent_change_24h": 7.34295,
+        "volume_24h": 3312349137.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 3.59269%"
+        "reason": "Social activity: N/A, Price Change: 7.34295%"
+    },
+    {
+        "symbol": "link",
+        "price": 7.99,
+        "percent_change_24h": 6.6205,
+        "volume_24h": 204236973.0,
+        "galaxy_score": 0.0,
+        "reason": "Social activity: N/A, Price Change: 6.6205%"
     },
     {
         "symbol": "tao",
-        "price": 158.91,
-        "percent_change_24h": 3.37996,
-        "volume_24h": 119410327.0,
+        "price": 168.8,
+        "percent_change_24h": 6.37168,
+        "volume_24h": 99701486.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 3.37996%"
-    },
-    {
-        "symbol": "xrp",
-        "price": 0.761087,
-        "percent_change_24h": 2.88992,
-        "volume_24h": 1572201929.0,
-        "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 2.88992%"
-    },
-    {
-        "symbol": "shib",
-        "price": 3.18e-06,
-        "percent_change_24h": 2.44554,
-        "volume_24h": 37019732.0,
-        "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 2.44554%"
+        "reason": "Social activity: N/A, Price Change: 6.37168%"
     }
 ]
