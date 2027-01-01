@@ -1,82 +1,82 @@
 [
     {
-        "symbol": "near",
-        "price": 2.65,
-        "percent_change_24h": 19.24262,
-        "volume_24h": 787632759.0,
+        "symbol": "figr_heloc",
+        "price": 1.04,
+        "percent_change_24h": 1.25169,
+        "volume_24h": 84311813.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 19.24262%"
-    },
-    {
-        "symbol": "zec",
-        "price": 1000.48,
-        "percent_change_24h": 14.8987,
-        "volume_24h": 1351663669.0,
-        "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 14.8987%"
-    },
-    {
-        "symbol": "cc",
-        "price": 0.105771,
-        "percent_change_24h": 13.44737,
-        "volume_24h": 34068329.0,
-        "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 13.44737%"
-    },
-    {
-        "symbol": "ena",
-        "price": 0.130933,
-        "percent_change_24h": 12.3063,
-        "volume_24h": 362417949.0,
-        "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 12.3063%"
-    },
-    {
-        "symbol": "uni",
-        "price": 5.02,
-        "percent_change_24h": 11.36833,
-        "volume_24h": 353751833.0,
-        "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 11.36833%"
-    },
-    {
-        "symbol": "eth",
-        "price": 1643.44,
-        "percent_change_24h": 6.8662,
-        "volume_24h": 10767484726.0,
-        "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 6.8662%"
-    },
-    {
-        "symbol": "bch",
-        "price": 190.64,
-        "percent_change_24h": 6.83648,
-        "volume_24h": 99492686.0,
-        "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 6.83648%"
-    },
-    {
-        "symbol": "btc",
-        "price": 51086.0,
-        "percent_change_24h": 6.73459,
-        "volume_24h": 31614596769.0,
-        "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 6.73459%"
+        "reason": "Social activity: N/A, Price Change: 1.25169%"
     },
     {
         "symbol": "hype",
-        "price": 69.43,
-        "percent_change_24h": 6.73321,
-        "volume_24h": 947840763.0,
+        "price": 70.18,
+        "percent_change_24h": 1.19662,
+        "volume_24h": 886224041.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 6.73321%"
+        "reason": "Social activity: N/A, Price Change: 1.19662%"
     },
     {
-        "symbol": "pepe",
-        "price": 4.01e-06,
-        "percent_change_24h": 6.61321,
-        "volume_24h": 250667197.0,
+        "symbol": "xmr",
+        "price": 398.92,
+        "percent_change_24h": 0.91181,
+        "volume_24h": 41038993.0,
         "galaxy_score": 0.0,
-        "reason": "Social activity: N/A, Price Change: 6.61321%"
+        "reason": "Social activity: N/A, Price Change: 0.91181%"
+    },
+    {
+        "symbol": "okb",
+        "price": 90.27,
+        "percent_change_24h": 0.82738,
+        "volume_24h": 30707669.0,
+        "galaxy_score": 0.0,
+        "reason": "Social activity: N/A, Price Change: 0.82738%"
+    },
+    {
+        "symbol": "zec",
+        "price": 1007.62,
+        "percent_change_24h": 0.66189,
+        "volume_24h": 1105958149.0,
+        "galaxy_score": 0.0,
+        "reason": "Social activity: N/A, Price Change: 0.66189%"
+    },
+    {
+        "symbol": "leo",
+        "price": 9.07,
+        "percent_change_24h": 0.14955,
+        "volume_24h": 1025936.0,
+        "galaxy_score": 0.0,
+        "reason": "Social activity: N/A, Price Change: 0.14955%"
+    },
+    {
+        "symbol": "usdy",
+        "price": 1.16,
+        "percent_change_24h": 0.04561,
+        "volume_24h": 3680462.0,
+        "galaxy_score": 0.0,
+        "reason": "Social activity: N/A, Price Change: 0.04561%"
+    },
+    {
+        "symbol": "usyc",
+        "price": 1.15,
+        "percent_change_24h": 0.04336,
+        "volume_24h": 0.0,
+        "galaxy_score": 0.0,
+        "reason": "Social activity: N/A, Price Change: 0.04336%"
+    },
+    {
+        "symbol": "usd1",
+        "price": 0.999284,
+        "percent_change_24h": 0.03275,
+        "volume_24h": 367490940.0,
+        "galaxy_score": 0.0,
+        "reason": "Social activity: N/A, Price Change: 0.03275%"
+    },
+    {
+        "symbol": "xaut",
+        "price": 3562.49,
+        "percent_change_24h": 0.01639,
+        "volume_24h": 103939322.0,
+        "galaxy_score": 0.0,
+        "reason": "Social activity: N/A, Price Change: 0.01639%"
     }
 ]
